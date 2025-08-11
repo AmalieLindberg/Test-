@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2025-08-11 13:55:48.948,=C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Unit1.pas</Transaction>
+    <Transaction>2025-08-11 13:56:58.814,C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Test2\Unit1.pas=C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Unit1.pas</Transaction>
+    <Transaction>2025-08-11 13:56:58.814,C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Test2\Unit1.dfm=C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Unit1.dfm</Transaction>
+    <Transaction>2025-08-11 13:57:01.367,C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Test2\Project1.dproj=C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Project1.dproj</Transaction>
+    <Transaction>2025-08-11 14:10:49.496,C:\Users\Lindb\Desktop\Test\Unit1.pas=C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Test2\Unit1.pas</Transaction>
+    <Transaction>2025-08-11 14:10:49.496,C:\Users\Lindb\Desktop\Test\Unit1.dfm=C:\Users\Lindb\Desktop\Praktik\RAD Studio Projekter\Test2\Unit1.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
